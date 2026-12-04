@@ -1,0 +1,64 @@
+{
+  "id": "20261204-1000",
+  "topic": "5 hal yang dicek pabrik sapu sebelum memilih supplier bulu",
+  "created": "2026-12-04T03:00:39.626Z",
+  "lang": "en",
+  "caption": "Choosing a bristle supplier is one of the most important decisions a broom or brush manufacturer makes. A weak filament can ruin an entire production run, so smart buyers check these points before they order.\n\n1. Diameter consistency. Stable thickness keeps every batch uniform, so brushes perform the same from start to finish.\n2. Stiffness that fits the use. Floor sweeping, kitchen cleaning and industrial brushes all need different stiffness.\n3. Color and finish stability. Shades and Gold Series finishes should match from one run to the next.\n4. Sample testing. Test samples in your own machines before committing to a bulk order.\n5. Capacity and reliability. Confirm the factory can keep up with your volume and deliver on schedule.\n\nAt PT Indofilament Global Plastic, we run modern filament machines in Tangerang, use recycled plastic raw materials, and support custom and private label programs for broom and brush makers at home and abroad. Visitors are always welcome to see our production firsthand.\n\nReady to test our filament? Request a sample via WhatsApp +62 831-6591-3330 or DM us.\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #brushmanufacturer #madeinindonesia #privatelabel #OEM #goldseries #sustainablemanufacturing",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Supplier Checklist",
+      "title": "Before You Choose a *Filament Supplier*",
+      "lead": "Five checks smart broom and brush makers run before committing to a bristle supplier.",
+      "bg": "brush-hero"
+    },
+    {
+      "type": "points",
+      "kicker": "Checks 1-3",
+      "title": "Quality Checks That *Matter*",
+      "items": [
+        {
+          "t": "Consistent Diameter",
+          "d": "Stable thickness keeps every batch uniform, so brushes perform the same."
+        },
+        {
+          "t": "Stiffness Matched to Use",
+          "d": "Stiffness should match the use, from floor sweeping to delicate cleaning."
+        },
+        {
+          "t": "Color and Finish Stability",
+          "d": "Shades and finishes should match from one production run to the next."
+        }
+      ],
+      "bg": "broom-bristles"
+    },
+    {
+      "type": "points",
+      "kicker": "Checks 4-5",
+      "title": "Partnership *Checks*",
+      "items": [
+        {
+          "t": "Sample Testing First",
+          "d": "Test samples in your own machines before committing to a bulk order."
+        },
+        {
+          "t": "Capacity and Reliability",
+          "d": "Confirm the factory can keep up with your volume and deliver on schedule."
+        }
+      ],
+      "bg": "brush-bristles"
+    },
+    {
+      "type": "photo",
+      "kicker": "Visit the Factory",
+      "title": "See Production *Firsthand*",
+      "lead": "Visit our Tangerang plant or request samples to see these checks in action.",
+      "photo": "factory-hall"
+    },
+    {
+      "type": "cta",
+      "title": "Let's Talk Filament Supply",
+      "lead": "Request a sample via WhatsApp +62 831-6591-3330 or visit indofilamentglobalplastic.com"
+    }
+  ]
+}
