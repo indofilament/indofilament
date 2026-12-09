@@ -1,0 +1,80 @@
+{
+  "id": "20261209-1000",
+  "topic": "OEM & private label: filamen custom untuk merek sapu/sikat Anda",
+  "created": "2026-12-09T03:00:38.484Z",
+  "lang": "en",
+  "caption": "Your broom or brush is only as good as its filament. At Indofilament Global Plastic, we make custom filament for brand owners who want their own product line to stand out.\n\nOur OEM and private label service covers:\n- Custom colors, from our standard palette (yellow, green, blue, pink, red, purple, orange, black, white) to fully custom shades\n- Adjustable diameter, length and stiffness to match your broom or brush design\n- Gold Series finishes, Bright Gold and Copper Gold, for premium lines\n- Nylon filament made from recycled plastic raw material\n\nNot sure what fits your range yet? Request a sample first and test it in your own production.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us. Visit us at Jl. Perancis No.79, Dadap, Tangerang, or see indofilamentglobalplastic.com.\n\n#broomfilament #brushfilament #nylonfilament #privatelabel #OEM #goldseries #broommanufacturer #madeinindonesia #customfilament",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "OEM & Private Label",
+      "title": "Custom filament for *your* brand",
+      "lead": "Custom colors, diameter and stiffness, built around your broom or brush line.",
+      "bg": "custom-oem"
+    },
+    {
+      "type": "points",
+      "kicker": "What we offer",
+      "title": "Custom filament, built *to spec*",
+      "items": [
+        {
+          "t": "Custom colors",
+          "d": "Choose from our standard palette or request fully custom shades for your range."
+        },
+        {
+          "t": "Adjustable specs",
+          "d": "Diameter, length and stiffness tailored to your broom or brush design."
+        },
+        {
+          "t": "Gold Series finish",
+          "d": "Bright Gold and Copper Gold pearl finishes for premium product lines."
+        },
+        {
+          "t": "Private label support",
+          "d": "Filament supplied for your own brand and product line, ready for OEM production."
+        },
+        {
+          "t": "Recycled raw material",
+          "d": "Made from recycled plastic raw material, an eco-friendly choice for your brand."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "photo",
+      "kicker": "Sampling",
+      "title": "See it before you *commit*",
+      "lead": "Request samples to test color, diameter and stiffness in your own production before placing a larger order.",
+      "photo": "custom-samples"
+    },
+    {
+      "type": "points",
+      "kicker": "Who we work with",
+      "title": "Made for *brand owners* and buyers",
+      "items": [
+        {
+          "t": "Broom & brush brands",
+          "d": "Build your own range with filament matched to your products."
+        },
+        {
+          "t": "Distributors",
+          "d": "Supply consistent filament for your private label programs."
+        },
+        {
+          "t": "Importers",
+          "d": "Source custom OEM filament directly from our Tangerang factory."
+        },
+        {
+          "t": "Manufacturers",
+          "d": "Filament for sweeping, cleaning and industrial brush production."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "cta",
+      "title": "Let's build your custom filament",
+      "lead": "Send us your specs or request a sample. Message WhatsApp +62 831-6591-3330 or visit our Tangerang factory."
+    }
+  ]
+}
