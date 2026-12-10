@@ -10,7 +10,8 @@
       "kicker": "Gold Series",
       "title": "Gold Broom Bristles That *Elevate* Your Product",
       "lead": "Bright Gold and Copper Gold with a pearl finish for your broom brand.",
-      "bg": "bright-gold"
+      "bg": "nagoya-brooms",
+      "layout": "top"
     },
     {
       "type": "photo",
@@ -70,7 +71,7 @@
         }
       ],
       "note": "Made from recycled plastic raw materials, eco-friendly.",
-      "bg": "factory-hall"
+      "bg": "showroom-shelf"
     },
     {
       "type": "cta",

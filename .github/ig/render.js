@@ -4,7 +4,7 @@ const fs = require('fs'), path = require('path');
 const puppeteer = require('puppeteer-core');
 const ROOT = path.join(__dirname, '..', '..');
 const IMG = 'file://' + path.join(ROOT, 'img').replace(/\\/g, '/') + '/';
-const FOTO = ['bright-gold', 'copper-gold', 'yellow', 'green', 'blue', 'pink', 'broom-bristles', 'brush-bristles', 'brush-bundles', 'brush-hero', 'brush-hero2', 'custom-oem', 'custom-samples', 'factory-hall', 'home-hero-bg', 'team'];
+const FOTO = ['filament-colors', 'recycled-flakes', 'recycled-pellets', 'showroom-shelf', 'bristle-trio', 'bristle-trio-close', 'nagoya-wall', 'nagoya-brooms', 'bristle-bags', 'bright-gold', 'copper-gold', 'yellow', 'green', 'blue', 'pink', 'broom-bristles', 'brush-bristles', 'brush-bundles', 'brush-hero', 'brush-hero2', 'custom-oem', 'custom-samples', 'factory-hall', 'home-hero-bg', 'team'];
 const WA = 'WhatsApp +62 831-6591-3330';
 
 const esc = s => String(s == null ? '' : s).replace(/&/g, '&amp;').replace(/</g, '&lt;').replace(/>/g, '&gt;').replace(/"/g, '&quot;');
@@ -45,12 +45,14 @@ h2{font:800 66px/1.1 'Playfair Display',serif}
 `;
 
 const tpl = {
-  cover: s => `<div class="bg" style="background-image:url('${foto(s.bg)}')"></div><div class="shade"${s.bg === 'team' ? ' style="background:linear-gradient(180deg,#022620 0%,rgba(2,38,32,.94) 42%,rgba(2,38,32,.45) 54%,rgba(2,38,32,0) 66%,rgba(2,38,32,0) 82%,rgba(2,38,32,.75) 100%)"' : ''}></div>
-    <div style="position:absolute;left:72px;right:72px;${s.bg === 'team' ? 'top:190px' : 'bottom:170px'}">
+  cover: s => `<div class="bg" style="background-image:url('${foto(s.bg)}')"></div><div class="shade"${(s.bg === 'team' || s.layout === 'top') ? ' style="background:linear-gradient(180deg,#022620 0%,rgba(2,38,32,.94) 42%,rgba(2,38,32,.45) 54%,rgba(2,38,32,0) 66%,rgba(2,38,32,0) 82%,rgba(2,38,32,.75) 100%)"' : ''}></div>
+    <div style="position:absolute;left:72px;right:72px;${(s.bg === 'team' || s.layout === 'top') ? 'top:190px' : 'bottom:170px'}">
       <div class="kicker">${esc(s.kicker)}</div><div style="height:28px"></div>
       <h1>${gold(s.title)}</h1>
       <div style="height:36px"></div><div class="line"></div><div style="height:36px"></div>
       <p class="lead">${esc(s.lead)}</p></div>`,
+  cover2: s => `<div style="position:absolute;left:72px;right:72px;top:170px;height:430px;display:grid;grid-template-columns:${s.bg2 ? '1fr 1fr' : '1fr'};gap:24px"><div style="border-radius:28px;background:url('${foto(s.bg)}') ${s.pos || 'center'}/cover"></div>${s.bg2 ? `<div style="border-radius:28px;background:url('${foto(s.bg2)}') center/cover"></div>` : ''}</div>
+    <div style="position:absolute;left:72px;right:72px;bottom:170px"><div class="kicker">${esc(s.kicker)}</div><div style="height:28px"></div><h1>${gold(s.title)}</h1><div style="height:36px"></div><div class="line"></div><div style="height:36px"></div><p class="lead">${esc(s.lead)}</p></div>`,
   points: s => `
     <div class="top"><div class="kicker">${esc(s.kicker)}</div><div style="height:24px"></div>
       <h2>${gold(s.title)}</h2><div style="height:48px"></div>
@@ -68,7 +70,7 @@ const tpl = {
     </div>`,
   photo: s => `<div class="top"><div class="kicker">${esc(s.kicker)}</div><div style="height:24px"></div>
       <h2>${gold(s.title)}</h2><div style="height:44px"></div>
-      <div style="height:680px;border-radius:28px;background:url('${foto(s.photo)}') center/cover"></div>
+      <div style="height:680px;border-radius:28px;background:url('${foto(s.photo)}') ${s.pos || 'center'}/cover"></div>
       <div style="height:40px"></div><p class="lead">${esc(s.lead)}</p></div>`,
   cta: s => `<div class="top"><div style="display:grid;grid-template-columns:repeat(3,1fr);gap:18px">
         ${['yellow', 'green', 'blue', 'pink', 'bright-gold', 'copper-gold'].map(c => `<div style="height:220px;border-radius:22px;background:url('${foto(c)}') center/cover"></div>`).join('')}

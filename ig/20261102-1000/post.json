@@ -10,7 +10,7 @@
       "kicker": "Bristle Colors",
       "title": "Broom & Brush Bristle Colors, *Matched* to Your Brand",
       "lead": "From standard colors to Gold Series and custom, pick what suits your product best.",
-      "bg": "bright-gold"
+      "bg": "bristle-bags"
     },
     {
       "type": "points",
@@ -59,14 +59,15 @@
         }
       ],
       "note": "See the colors in person with a sample before you decide.",
-      "bg": "green"
+      "bg": "showroom-shelf"
     },
     {
       "type": "photo",
       "kicker": "Samples",
       "title": "See the Colors in Person",
       "lead": "Request a sample to confirm color and bristle character match your product before production.",
-      "photo": "custom-samples"
+      "photo": "filament-colors",
+      "pos": "center 43%"
     },
     {
       "type": "cta",

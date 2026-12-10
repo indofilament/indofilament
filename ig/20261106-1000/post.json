@@ -6,11 +6,12 @@
   "caption": "A clean broom can care for the environment too. 🌿 At PT Indofilament Global Plastic, our broom and brush bristles are made from nylon filament using recycled plastic raw materials. The result is still strong and consistent, with color options from yellow, green, blue, and pink to our Gold Series, plus diameter, length, and stiffness you can adjust to your needs.\n\nIdeal for broom and brush brands, distributors, and importers who want to offer more eco-friendly products. We also offer custom filament, OEM, and private label.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us now.\n\n#broomfilament #brushfilament #nylonfilament #recycledmaterials #ecofriendly #madeinindonesia #privatelabel #OEM #broommanufacturer #brushmanufacturer",
   "slides": [
     {
-      "type": "cover",
+      "type": "cover2",
       "kicker": "Eco-Friendly",
       "title": "Broom Bristles From *Recycled Plastic* Raw Materials",
       "lead": "Nylon filament from recycled plastic raw materials, a more eco-friendly choice.",
-      "bg": "home-hero-bg"
+      "bg": "recycled-flakes",
+      "bg2": "recycled-pellets"
     },
     {
       "type": "points",
@@ -41,7 +42,7 @@
       "kicker": "From the Factory",
       "title": "Filament for *Brooms and Brushes*",
       "lead": "From broom bristles to industrial brushes, our recycled raw materials suit many products.",
-      "photo": "broom-bristles"
+      "photo": "bristle-trio-close"
     },
     {
       "type": "stats",
@@ -66,7 +67,7 @@
         }
       ],
       "note": "Made in Tangerang, Banten, for partners in Indonesia and worldwide.",
-      "bg": "factory-hall"
+      "bg": "bristle-trio"
     },
     {
       "type": "cta",

@@ -6,11 +6,12 @@
   "caption": "Do you have your own broom or brush brand and want bristles that truly match your product's character? At Indofilament, filament can be made custom (OEM) and private label, from color and diameter to length and stiffness. The color range is complete, including our Gold series with a pearl finish. The main material is nylon from recycled plastic raw materials, so it stays eco-friendly.\n\nBefore mass production, you can request a sample to test the results. Our factory in Tangerang is also open for visits from brand owners, distributors, and importers.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us now.\n\n#broomfilament #brushfilament #nylonfilament #OEM #privatelabel #madeinindonesia #broommanufacturer #brushmanufacturer #Tangerang #recycledmaterials",
   "slides": [
     {
-      "type": "cover",
+      "type": "cover2",
       "kicker": "OEM & Private Label",
       "title": "*Custom* filament for your broom & brush brand",
       "lead": "Bristles to your specs and brand identity, made at our factory in Tangerang.",
-      "bg": "custom-oem"
+      "bg": "filament-colors",
+      "pos": "center 55%"
     },
     {
       "type": "points",
@@ -59,14 +60,14 @@
         }
       ],
       "note": "Main material nylon, produced in Dadap, Tangerang, Banten.",
-      "bg": "factory-hall"
+      "bg": "bristle-bags"
     },
     {
       "type": "photo",
       "kicker": "Before Production",
       "title": "See Samples Before *Mass* Production",
       "lead": "Test color, diameter, and stiffness with samples. Our Tangerang factory is open for visits.",
-      "photo": "custom-samples"
+      "photo": "nagoya-brooms"
     },
     {
       "type": "cta",
