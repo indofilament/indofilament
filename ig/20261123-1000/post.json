@@ -1,0 +1,77 @@
+{
+  "id": "20261123-1000",
+  "topic": "Bahan baku sapu & sikat buatan lokal: kurangi ketergantungan impor",
+  "created": "2026-11-23T03:00:39.869Z",
+  "lang": "en",
+  "caption": "Where do your broom and brush filaments come from? 🌍\n\nAt PT Indofilament Global Plastic, we are building a more self-reliant supply chain for the broom and brush industry. Our nylon filament is produced locally in Tangerang, Banten, using modern machines and recycled plastic raw materials. By producing in Indonesia, we help reduce dependence on imported filament, giving brand owners, distributors and importers a more stable and eco-friendly source.\n\nWhat you can expect:\n✅ Nylon filament for broom and brush applications\n✅ Standard colors and Gold Series finishes\n✅ Custom diameter, length and stiffness\n✅ OEM and private label options\n\nInterested in testing our filament for your next production run? Request a sample via WhatsApp +62 831-6591-3330 or DM us. You are also welcome to visit our factory.\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #madeinindonesia #privatelabel #OEM #goldseries",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Made in Indonesia",
+      "title": "Building Brush Supply from *Local* Materials",
+      "lead": "Locally produced nylon filament for broom and brush makers at home and abroad.",
+      "bg": "factory-hall"
+    },
+    {
+      "type": "points",
+      "kicker": "Why it matters",
+      "title": "Less Dependence on Imports",
+      "items": [
+        {
+          "t": "Stable local supply",
+          "d": "Nylon filament made in Indonesia supports steadier production planning."
+        },
+        {
+          "t": "Recycled raw materials",
+          "d": "Made from recycled plastic raw materials for a greener product line."
+        },
+        {
+          "t": "Modern production",
+          "d": "Modern filament machines have run in full operation since February 2026."
+        },
+        {
+          "t": "Custom to your spec",
+          "d": "Diameter, length and stiffness can be adjusted to your brush design."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "stats",
+      "kicker": "By the numbers",
+      "title": "Capacity at a Glance",
+      "stats": [
+        {
+          "big": "5 Ton",
+          "small": "Maximum production per day"
+        },
+        {
+          "big": "Feb 2026",
+          "small": "Full operation began"
+        },
+        {
+          "big": "Gold Series",
+          "small": "Bright Gold and Copper Gold"
+        },
+        {
+          "big": "OEM",
+          "small": "Custom and private label filament"
+        }
+      ],
+      "note": "Produced in Tangerang, Banten, for domestic and export customers.",
+      "bg": "brush-hero"
+    },
+    {
+      "type": "photo",
+      "kicker": "Our commitment",
+      "title": "Built for Brush Makers Worldwide",
+      "lead": "Consistent filament for broom and brush brands, from standard colors to custom and private label.",
+      "photo": "custom-oem"
+    },
+    {
+      "type": "cta",
+      "title": "Request a Sample Today",
+      "lead": "Visit our factory in Tangerang or request a sample via WhatsApp +62 831-6591-3330."
+    }
+  ]
+}

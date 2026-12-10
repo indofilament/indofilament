@@ -1,0 +1,77 @@
+{
+  "id": "20261202-1000",
+  "topic": "Bedanya produsen sapu jadi vs produsen bulu sapu: siapa yang Anda butuhkan",
+  "created": "2026-12-02T03:00:38.258Z",
+  "lang": "en",
+  "caption": "Buying brooms and buying the filament that goes into them are two different sourcing decisions. Finished broom makers assemble handles, bristles and heads into complete products. Filament producers extrude the nylon bristle itself, and that is where diameter, stiffness, color and finish are set.\n\nIf you run a broom or brush brand, knowing which supplier you actually need can shape your quality, lead time and flexibility. A filament specialist can customize diameter, length and stiffness to your product, offer OEM and private label, and supply Gold Series finishes such as Bright Gold and Copper Gold.\n\nAt PT Indofilament Global Plastic, we focus on bristle filament made from recycled plastic raw material, with full operation since February 2026 serving domestic and export buyers.\n\nRequest a sample via WhatsApp +62 831-6591-3330 or DM us. Our factory in Tangerang is open for visits too.\n\n#broomfilament #brushfilament #nylonfilament #broommanufacturer #madeinindonesia #privatelabel #OEM #goldseries",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Broom Supply Chain",
+      "title": "Broom Maker or *Filament* Maker?",
+      "lead": "Know whom to source from: finished brooms or the bristle filament inside them.",
+      "bg": "broom-bristles"
+    },
+    {
+      "type": "points",
+      "kicker": "Who Makes What",
+      "title": "Two Different *Roles*",
+      "items": [
+        {
+          "t": "Finished broom makers",
+          "d": "Assemble handles, bristles and heads into complete brooms for retail."
+        },
+        {
+          "t": "Bristle filament producers",
+          "d": "Extrude nylon filament, customized in diameter, length and stiffness."
+        },
+        {
+          "t": "Why it matters",
+          "d": "Buying filament direct gives you control over quality, color and cost."
+        },
+        {
+          "t": "Custom and private label",
+          "d": "Filament can be OEM or private label, with Gold Series finishes available."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "stats",
+      "kicker": "Our Capacity",
+      "title": "Built for *Steady* Supply",
+      "stats": [
+        {
+          "big": "Feb 2026",
+          "small": "Full operation since"
+        },
+        {
+          "big": "5 tons",
+          "small": "Production capacity per day"
+        },
+        {
+          "big": "Gold",
+          "small": "Bright Gold and Copper Gold series"
+        },
+        {
+          "big": "Export",
+          "small": "Domestic and international markets"
+        }
+      ],
+      "note": "Made from recycled plastic raw material, environmentally friendly.",
+      "bg": "factory-hall"
+    },
+    {
+      "type": "photo",
+      "kicker": "Visit or Sample",
+      "title": "See the *Filament* Up Close",
+      "lead": "Request samples to check color, stiffness and finish before you commit to a production run.",
+      "photo": "custom-samples"
+    },
+    {
+      "type": "cta",
+      "title": "Source Filament *Direct*",
+      "lead": "Send your specs and request a sample via WhatsApp +62 831-6591-3330."
+    }
+  ]
+}
