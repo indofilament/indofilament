@@ -1,0 +1,77 @@
+{
+  "id": "20261211-1000",
+  "topic": "Bahan baku plastik daur ulang: bulu sapu yang lebih ramah lingkungan",
+  "created": "2026-12-11T03:00:38.041Z",
+  "lang": "en",
+  "caption": "Greener bristles start with smarter raw materials. At PT Indofilament Global Plastic, we use recycled plastic raw material as the base for our nylon filament, producing broom and brush bristles that support more sustainable manufacturing. 🌱\n\nOur modern filament machines have been in full operation since February 2026, with capacity up to 5 tons per day for domestic and export customers. We supply custom and OEM filament, private label programs, and our Gold Series in Bright Gold and Copper Gold finishes. Diameter, length and stiffness can be adjusted to match your broom or brush.\n\nLooking for a more eco-conscious bristle for your next range? Request a sample via WhatsApp +62 831-6591-3330 or DM us. Factory visits are welcome at Jl. Perancis No.79, Dadap, Tangerang.\n\n#broomfilament #brushfilament #nylonfilament #recycledmaterial #ecofriendly #broommanufacturer #privatelabel #OEM #goldseries #madeinindonesia",
+  "slides": [
+    {
+      "type": "cover",
+      "kicker": "Eco-Conscious Filament",
+      "title": "Brushes Made with *Recycled Plastic* Raw Material",
+      "lead": "Greener bristles for broom and brush makers, produced at our Tangerang factory.",
+      "bg": "brush-hero"
+    },
+    {
+      "type": "points",
+      "kicker": "Our Approach",
+      "title": "Greener Bristles by Design",
+      "items": [
+        {
+          "t": "Recycled Raw Material",
+          "d": "We use recycled plastic raw material as the base for our nylon filament."
+        },
+        {
+          "t": "Modern Machinery",
+          "d": "Our modern filament machines have run in full operation since February 2026."
+        },
+        {
+          "t": "Custom Options",
+          "d": "Diameter, length and stiffness can be adjusted to your broom or brush."
+        },
+        {
+          "t": "Friendlier Production",
+          "d": "A more sustainable choice for brands that value environmental responsibility."
+        }
+      ],
+      "bg": ""
+    },
+    {
+      "type": "stats",
+      "kicker": "Capacity",
+      "title": "Built for Steady Supply",
+      "stats": [
+        {
+          "big": "5 Ton",
+          "small": "Production capacity per day"
+        },
+        {
+          "big": "Feb 2026",
+          "small": "Full operation started"
+        },
+        {
+          "big": "Custom",
+          "small": "Colors, diameter, length, stiffness"
+        },
+        {
+          "big": "Export",
+          "small": "Domestic and export markets served"
+        }
+      ],
+      "note": "Up to 5 tons per day, supplying domestic and export customers.",
+      "bg": "factory-hall"
+    },
+    {
+      "type": "photo",
+      "kicker": "Color Range",
+      "title": "Gold Series and *Custom* Colors",
+      "lead": "Yellow, green, blue, pink and Gold Series available, plus custom colors on request.",
+      "photo": "bright-gold"
+    },
+    {
+      "type": "cta",
+      "title": "Request a Sample Today",
+      "lead": "Ask for a sample or visit our factory in Tangerang. WhatsApp +62 831-6591-3330."
+    }
+  ]
+}
